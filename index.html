@@ -2,6 +2,7 @@
 <html lang="id">
 <head>
 <style>
+    /* Base Blueprint Styles */
     .product-container {
         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         line-height: 1.6;
@@ -10,6 +11,8 @@
         padding: 30px;
         border-radius: 10px;
         border: 1px solid #363a45;
+        max-width: 800px;
+        margin: 20px auto;
     }
     .header {
         text-align: center;
@@ -19,6 +22,8 @@
     }
     h1 { color: #2962ff; margin: 0; font-size: 28px; }
     h2 { color: #00bcd4; border-left: 4px solid #00bcd4; padding-left: 10px; margin-top: 25px; }
+    
+    /* Feature Grid Layout */
     .feature-grid {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -30,6 +35,8 @@
         border-radius: 8px;
         border: 1px solid #363a45;
     }
+    
+    /* List & Typography */
     .advantage-list {
         list-style: none;
         padding: 0;
@@ -49,6 +56,40 @@
         font-size: 12px;
         margin-bottom: 10px;
     }
+
+    /* CTA Section Styling (Pembaruan) */
+    .cta-container {
+        text-align: center;
+        margin-top: 40px;
+        padding: 30px;
+        border-top: 1px solid #363a45;
+        background: linear-gradient(180deg, #131722 0%, #1e222d 100%);
+    }
+    .btn-blueprint {
+        display: inline-block;
+        background: #2962ff;
+        color: #ffffff;
+        text-decoration: none;
+        padding: 18px 40px;
+        font-size: 18px;
+        font-weight: bold;
+        border-radius: 5px;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(41, 98, 255, 0.3);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+    .btn-blueprint:hover {
+        background: #1e4bd8;
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px rgba(41, 98, 255, 0.5);
+    }
+    .cta-subtext {
+        display: block;
+        margin-top: 15px;
+        font-size: 13px;
+        color: #848e9c;
+    }
 </style>
 </head>
 <body>
@@ -66,35 +107,42 @@
     <div class="feature-grid">
         <div class="feature-item">
             <strong>1. Triple MTF Trend Guard</strong>
-            <p>Sinyal hanya akan tervalidasi jika tren di Weekly (W) dan Daily (D) selaras. Ini mengeliminasi 80% <em>false signals</em> yang sering terjadi di timeframe kecil.</p>
+            <p>Sinyal hanya akan tervalidasi jika tren di Weekly (W) dan Daily (D) selaras. Ini mengeliminasi 80% <em>false signals</em>.</p>
         </div>
         <div class="feature-item">
             <strong>2. Adaptive Volatility Targets (T1-T4)</strong>
-            <p>Target profit tidak menggunakan angka statis, melainkan dihitung berdasarkan <strong>Standard Deviation</strong> market saat ini. Target akan melebar saat market volatil dan menyempit saat market tenang.</p>
+            <p>Target profit dihitung berdasarkan <strong>Standard Deviation</strong> market saat ini. Melebar saat volatil, menyempit saat tenang.</p>
         </div>
         <div class="feature-item">
             <strong>3. Smart Consolidation Filter</strong>
-            <p>Dilengkapi dengan <em>Sideway Threshold</em> (0.35%). Sistem otomatis mendeteksi market "Sloppy" atau konsolidasi untuk menjaga modal Anda dari <em>whipsaw</em>.</p>
+            <p>Dilengkapi <em>Sideway Threshold</em> (0.35%) untuk menjaga modal Anda dari market yang tidak menentu (whipsaw).</p>
         </div>
         <div class="feature-item">
             <strong>4. Dynamic Pivot SNR</strong>
-            <p>Menampilkan Support & Resistance berbasis Pivot Point secara otomatis untuk membantu Anda melihat hambatan harga di depan mata secara real-time.</p>
+            <p>Menampilkan Support & Resistance berbasis Pivot Point secara otomatis untuk melihat hambatan harga secara real-time.</p>
         </div>
     </div>
 
     <h2>💎 Keunggulan (Advantages)</h2>
     <ul class="advantage-list">
-        <li><span class="clean-visual">Visual Profesional & Bersih:</span> Tanpa label "BUY/SELL" yang mengganggu. Sinyal dikonversi menjadi garis target presisi dan highlight background yang elegan.</li>
-        <li><span class="highlight">4 Mode Trading:</span> Scalping, Intraday, Swing, atau Custom. Algoritma menyesuaikan lookback volatility secara otomatis sesuai gaya trading Anda.</li>
-        <li><span class="highlight">Anchor Source Flexible:</span> Pilih titik acuan target dari Weekly Wick, Daily Wick, atau H4 Wick untuk akurasi level institusional.</li>
-        <li><strong>Real-Time Data Dashboard:</strong> Panel informasi lengkap di pojok layar yang menampilkan status market, kekuatan tren, hingga kalkulasi target T1-T4 secara instan.</li>
+        <li><span class="clean-visual">Visual Profesional & Bersih:</span> Konversi sinyal menjadi garis target presisi tanpa teks "BUY/SELL" yang mengganggu.</li>
+        <li><span class="highlight">4 Mode Trading:</span> Scalping, Intraday, Swing, atau Custom dengan lookback volatility otomatis.</li>
+        <li><span class="highlight">Anchor Source Flexible:</span> Pilih titik acuan target dari Weekly, Daily, atau H4 Wick untuk akurasi institusional.</li>
+        <li><strong>Real-Time Data Dashboard:</strong> Panel informasi kekuatan tren dan kalkulasi target instan di pojok layar.</li>
     </ul>
 
     <h2>🎯 Siapa yang Membutuhkan Ini?</h2>
-    <p>Trader yang bosan dengan indikator yang "penuh sampah visual" dan menginginkan sistem trading berbasis <strong>Rule-Based Trading</strong> yang ketat, logis, dan matematis.</p>
+    <p>Trader yang menginginkan sistem <strong>Rule-Based Trading</strong> yang ketat, logis, dan matematis tanpa sampah visual.</p>
 
     <div style="text-align: center; margin-top: 30px; padding: 20px; background: #2962ff1a; border-radius: 8px;">
         <p style="margin: 0; font-weight: bold;">"Trading bukan tentang menebak, tapi tentang mengikuti Blueprint yang teruji."</p>
+    </div>
+
+    <div class="cta-container">
+        <a href="https://lynk.id/bongkaruncle/v2kd93vvjdz9" class="btn-blueprint">
+            Dapatkan Akses Blueprint V8.2 Sekarang
+        </a>
+        <span class="cta-subtext">Bergabunglah dengan komunitas trader disiplin hari ini.</span>
     </div>
 </div>
 
